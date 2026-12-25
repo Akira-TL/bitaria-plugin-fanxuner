@@ -14,5 +14,5 @@
   ],
   "repo": "https://github.com/Akira-TL/bitaria-plugin-fanxuner",
   "enabledByDefault": true,
-  "cover": "https://raw.githubusercontent.com/Akira-TL/bitaria-plugin-fanxuner/main/assets/cover.webp"
+  "cover": "assets/cover.webp"
 }
